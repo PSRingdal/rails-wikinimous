@@ -1,0 +1,13 @@
+<div class="nav">
+<%= link_to "Wikinimous", articles_path , class: "home-btn"%>
+<%= link_to "New Article", new_article_path, class: "new-btn" %>
+</div>
+
+<% @articles.each do |article|%>
+<ul class="list">
+<li>
+  <%= link_to article.title, article_path(article), class: "titlelink" %>
+  <p><%= article.content %></p>
+</li>
+</ul>
+<% end %>

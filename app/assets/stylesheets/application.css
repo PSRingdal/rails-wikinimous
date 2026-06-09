@@ -8,3 +8,45 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ body{
+    text-align: center;
+ }
+.list{
+  list-style: none;
+  font-size: 25px;
+}
+
+.titlelink {
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: rgb(252, 249, 249);
+}
+
+.nav button{
+height: 40px;
+}
+
+.nav h1 {
+  font-size: 20px;
+}
+
+.new-btn {
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px
+
+}
+
+.home-btn {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}

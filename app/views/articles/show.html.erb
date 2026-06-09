@@ -1,0 +1,14 @@
+<div class="nav">
+<%= link_to "Wikinimous", articles_path , class: "home-btn"%>
+<%= link_to "New Article", new_article_path, class: "new-btn" %>
+</div>
+
+<i class="fa-solid fa-pen"></i>
+<%= link_to "Edit", edit_article_path%>
+<h1><%=@article.title%></h1>
+content: <%= @article.content %>
+<i class="fa-solid fa-trash-can"></i>
+<%= link_to "Delete",
+article_path(@article),
+ data: {turbo_method: :delete, turbo_confirm: "Are you sure?"}
+ %>

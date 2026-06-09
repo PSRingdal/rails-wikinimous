@@ -1,0 +1,7 @@
+<div class="nav">
+<%= link_to "Wikinimous", articles_path , class: "home-btn"%>
+<%= link_to "New Article", new_article_path, class: "new-btn" %>
+</div>
+
+<h1>Edit <%= @article.title %></h1>
+<%= render "form", article: @article %>
